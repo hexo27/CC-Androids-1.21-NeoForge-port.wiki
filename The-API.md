@@ -52,7 +52,7 @@ Requires fuel.
 ***
 
 ### jump()
-Makes the android jump.
+Makes the android jump. (this one was added by the fork, it is not in the original mod. i just really wanted it)
 
 Errors if
 - The android has no fuel.
