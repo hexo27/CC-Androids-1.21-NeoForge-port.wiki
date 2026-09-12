@@ -52,7 +52,10 @@ Requires fuel.
 ***
 
 ### jump()
-Makes the android jump on the spot.
+Makes the android jump.
+
+Errors if
+- The android has no fuel.
 
 Requires fuel.
 
