@@ -31,6 +31,6 @@ Then apply a [Redstone Reactor](https://github.com/hexo27/CC-Androids-1.21-NeoFo
 ***
 
 And finally, apply an [Android CPU](https://github.com/hexo27/CC-Androids-1.21-NeoForge-port/wiki/Items#android-cpu).  
-This will finalize the construction and leave you with a branch new Android!
+This will finalize the construction and leave you with a brand new Android!
 
 ![image](https://github.com/user-attachments/assets/93e594d2-85e8-4eda-aee6-608156077558)
