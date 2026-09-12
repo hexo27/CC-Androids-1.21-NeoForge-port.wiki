@@ -10,9 +10,9 @@ Rogue Androids are the one hostile mob added by the mod,
 spawning in caves where the light level is below four.
 
 Drops three items selected from a weighted pool of:
-- [Components](https://github.com/ThunderBear2006/CC-Androids/wiki/Items#components) with a weight of 50
+- [Components](https://github.com/hexo27/CC-Androids-1.21-NeoForge-port/wiki/Items#components) with a weight of 50
 - Iron Ingots with a weight of 10
-- [Android CPUs](https://github.com/ThunderBear2006/CC-Androids/wiki/Items#android-cpu) with a weight of 1
+- [Android CPUs](https://github.com/hexo27/CC-Androids-1.21-NeoForge-port/wiki/Items#android-cpu) with a weight of 1
 
 The higher the weight the more likely an item is selected
 
@@ -26,9 +26,9 @@ The higher the weight the more likely an item is selected
 
 The Base Android, nothing special can be said about him but he gets the job done.
 
-Can only be obtained through [construction](https://github.com/ThunderBear2006/CC-Androids/wiki/Android-Construction).
+Can only be obtained through [construction](https://github.com/hexo27/CC-Androids-1.21-NeoForge-port/wiki/Android-Construction).
 
-Drops half of the components and iron ingots used to construct it as well as its [CPU](https://github.com/ThunderBear2006/CC-Androids/wiki/Items#android-cpu) and [Reactor](https://github.com/ThunderBear2006/CC-Androids/wiki/Items#redstone-reactor).
+Drops half of the components and iron ingots used to construct it as well as its [CPU](https://github.com/hexo27/CC-Androids-1.21-NeoForge-port/wiki/Items#android-cpu) and [Reactor](https://github.com/hexo27/CC-Androids-1.21-NeoForge-port/wiki/Items#redstone-reactor).
 
 ## Advanced Android
 
@@ -40,9 +40,9 @@ Drops half of the components and iron ingots used to construct it as well as its
 
 With the benefits of an Advanced Computer and better stats the Advanced Android is a good upgrade.
 
-Can only be obtained through [construction](https://github.com/ThunderBear2006/CC-Androids/wiki/Android-Construction).
+Can only be obtained through [construction](https://github.com/hexo27/CC-Androids-1.21-NeoForge-port/wiki/Android-Construction).
 
-Drops half of the components and gold ingots used to construct it as well as its [CPU](https://github.com/ThunderBear2006/CC-Androids/wiki/Items#android-cpu) and [Reactor](https://github.com/ThunderBear2006/CC-Androids/wiki/Items#redstone-reactor)
+Drops half of the components and gold ingots used to construct it as well as its [CPU](https://github.com/hexo27/CC-Androids-1.21-NeoForge-port/wiki/Items#android-cpu) and [Reactor](https://github.com/hexo27/CC-Androids-1.21-NeoForge-port/wiki/Items#redstone-reactor)
 
 ## Command Android
 
@@ -57,4 +57,4 @@ With the same stats as an Advanced Android the Command Android is capable of exe
 Can only be obtained in creative mode.  
 Can only be killed by players in creative mode.  
 
-If killed will drop a command block which can be inserted into a [Frame](https://github.com/ThunderBear2006/CC-Androids/wiki/Items#android-frame) like an [Android CPU](https://github.com/ThunderBear2006/CC-Androids/wiki/Items#android-cpu) to recover files
+If killed will drop a command block which can be inserted into a [Frame](https://github.com/hexo27/CC-Androids-1.21-NeoForge-port/wiki/Items#android-frame) like an [Android CPU](https://github.com/hexo27/CC-Androids-1.21-NeoForge-port/wiki/Items#android-cpu) to recover files
