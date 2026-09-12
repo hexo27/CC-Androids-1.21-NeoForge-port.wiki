@@ -51,6 +51,13 @@ Requires fuel.
 
 ***
 
+### jump()
+Makes the android jump on the spot.
+
+Requires fuel.
+
+***
+
 ### moveTo(Num x, Num y, Num z)
 Moves to the x y z coordinates.
 
@@ -131,6 +138,11 @@ Removes the item from the android's inventory and equips it in the android's mai
 Errors if
 - The android's main hand is occupied
 - The index is outside 0 and 8
+
+***
+
+### swapHands()
+Swaps the android's main hand and off hand items.
 
 ***
 
