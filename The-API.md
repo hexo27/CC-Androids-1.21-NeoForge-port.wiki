@@ -41,7 +41,7 @@ Requires fuel.
 
 ***
 
-### goto(Text entityUUID)
+### goTo(Text entityUUID)
 Moves to the entity until it is within 2 blocks distance.
 
 Errors if 
@@ -205,7 +205,7 @@ The parameter "type" only has to fit within a slice of an entity's "Type", so th
 
 ***
 
-### getClosestMob([[Text type])
+### getClosestMob([Text type])
 Returns a table of the closest mob found within a square radius of 10 with the following values:
 - uuid: The mob's universally unique identifier
 - name: The mob's name
